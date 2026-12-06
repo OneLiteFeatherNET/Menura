@@ -5,7 +5,7 @@ flyway = "12.6.1"
 postgresql = "42.7.14"
 junit = "6.0.3"
 testcontainers = "2.0.5"
-swagger-parser = "2.1.48"
+swagger-parser = "2.1.49"
 # AWS SDK v2 for the S3 API of the OLF Ceph object storage (presigned multipart uploads, change add-asset-upload).
 awssdk = "2.57.3"
 nimbus = "10.9"
