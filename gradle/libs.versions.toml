@@ -3,7 +3,7 @@
 micronaut = "5.1.0"
 flyway = "12.6.2"
 postgresql = "42.7.15"
-junit = "6.1.1"
+junit = "6.1.2"
 testcontainers = "2.0.5"
 swagger-parser = "2.1.49"
 # AWS SDK v2 for the S3 API of the OLF Ceph object storage (presigned multipart uploads, change add-asset-upload).
