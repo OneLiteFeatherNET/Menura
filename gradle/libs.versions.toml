@@ -2,7 +2,7 @@
 # Micronaut 5.0.2 and its platform (Quelea uses the same versions).
 micronaut = "5.0.2"
 flyway = "12.6.1"
-postgresql = "42.7.14"
+postgresql = "42.7.15"
 junit = "6.0.3"
 testcontainers = "2.0.5"
 swagger-parser = "2.1.49"
