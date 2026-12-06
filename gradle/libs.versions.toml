@@ -10,7 +10,7 @@ swagger-parser = "2.1.49"
 awssdk = "2.57.4"
 nimbus = "10.9"
 # RFC 5545 validator for the iCalendar feed tests only (change add-content-distribution, task 9.3).
-ical4j = "4.4.0"
+ical4j = "4.5.0"
 
 [libraries]
 flyway-core = { module = "org.flywaydb:flyway-core", version.ref = "flyway" }
