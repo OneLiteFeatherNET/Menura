@@ -45,7 +45,7 @@ services:
     restart: "no"
 
   garage:
-    image: dxflrs/garage:v2.5.0
+    image: dxflrs/garage:v2.6.0
     command: ["/garage", "-c", "/etc/garage.toml", "server"]
     depends_on:
       garage-secrets:
