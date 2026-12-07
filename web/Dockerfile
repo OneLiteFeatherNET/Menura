@@ -8,7 +8,7 @@
 # Builder: install with the lockfile and build web/dist. Only the built files
 # reach the runtime image: no node_modules, no sources.
 # ---------------------------------------------------------------------------
-FROM node:26.12.1-trixie-slim AS builder
+FROM node:26.14.0-trixie-slim AS builder
 
 # The pnpm version of web/package.json `packageManager`, installed directly so the image
 # does not depend on corepack (which current Node releases no longer bundle).
