@@ -8,7 +8,7 @@ testcontainers = "2.0.5"
 swagger-parser = "2.1.49"
 # AWS SDK v2 for the S3 API of the OLF Ceph object storage (presigned multipart uploads, change add-asset-upload).
 awssdk = "2.57.13"
-nimbus = "10.10"
+nimbus = "10.11"
 # RFC 5545 validator for the iCalendar feed tests only (change add-content-distribution, task 9.3).
 ical4j = "4.5.0"
 
