@@ -49,6 +49,6 @@
     "typescript-eslint": "8.70.1",
     "vite": "8.3.8",
     "vitest": "5.0.5",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.1"
   }
 }
