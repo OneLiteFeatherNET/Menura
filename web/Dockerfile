@@ -26,7 +26,7 @@ RUN pnpm build
 # ---------------------------------------------------------------------------
 # Runtime: unprivileged nginx with the static files and the SPA fallback.
 # ---------------------------------------------------------------------------
-FROM nginxinc/nginx-unprivileged:1.29.8-alpine AS runtime
+FROM nginxinc/nginx-unprivileged:1.31.7-alpine AS runtime
 
 COPY web/nginx/default.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /build/web/dist /usr/share/nginx/html
