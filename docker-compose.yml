@@ -36,7 +36,7 @@ services:
   # Existing values are kept, so re-running it changes nothing. It runs as root because the
   # volume is created root-owned.
   garage-secrets:
-    image: curlimages/curl:8.23.0
+    image: curlimages/curl:8.24.0
     user: "0:0"
     entrypoint: ["sh", "/init/garage-secrets.sh"]
     volumes:
@@ -69,7 +69,7 @@ services:
       start_period: 5s
 
   garage-init:
-    image: curlimages/curl:8.23.0
+    image: curlimages/curl:8.24.0
     # Runs as root to read the root-owned secrets volume.
     user: "0:0"
     entrypoint: ["sh", "/init/garage-init.sh"]
