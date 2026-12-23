@@ -30,7 +30,7 @@
     "@material/material-color-utilities": "0.3.0",
     "@playwright/test": "1.65.2",
     "@storybook/addon-a11y": "10.6.11",
-    "@storybook/addon-vitest": "10.6.11",
+    "@storybook/addon-vitest": "11.0.7",
     "@storybook/vue3-vite": "10.6.11",
     "@testcontainers/postgresql": "12.2.3",
     "@types/node": "26.6.12",
