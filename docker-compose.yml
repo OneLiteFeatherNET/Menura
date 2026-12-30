@@ -14,7 +14,7 @@
 
 services:
   postgres:
-    image: postgres:17.11
+    image: postgres:19.0
     environment:
       POSTGRES_DB: menura
       POSTGRES_USER: menura
